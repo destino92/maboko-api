@@ -63,7 +63,7 @@ group :development, :test do
 
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
-  gem "rspec-rails", "~> 6.1"                # Testing framework
+  gem "rspec-rails", "~> 8.0"                # Testing framework
   gem "factory_bot_rails"                    # Test data factories
   gem "faker"                                # Fake data generator
   gem "rswag-specs"                          # API testing + docs
