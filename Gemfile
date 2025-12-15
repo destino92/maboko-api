@@ -36,7 +36,7 @@ gem "image_processing", "~> 1.2"
 gem "rack-cors"
 
 # JSON serialization (formatting API responses)
-gem "active_model_serializers", "~> 0.10.0"
+gem "active_model_serializers", "~> 0.10.16"
 
 # Pagination (splitting large lists into pages)
 gem "pagy", "~> 9.0"
