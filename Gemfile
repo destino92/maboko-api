@@ -39,7 +39,7 @@ gem "rack-cors"
 gem "active_model_serializers", "~> 0.10.0"
 
 # Pagination (splitting large lists into pages)
-gem "pagy", "~> 9.0"
+gem "pagy", "~> 43.2"
 
 # API documentation
 gem "rswag-api"      # Serves API documentation
